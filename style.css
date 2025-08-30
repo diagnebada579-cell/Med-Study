@@ -1,0 +1,88 @@
+/* ================================
+   Styles généraux
+================================ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: white; /* texte blanc pour tout le site */
+    background: url('background.jpg') no-repeat center center/cover;
+    height: 100vh;
+}
+
+/* Overlay commun pour toutes les pages */
+.overlay {
+    background: rgba(0, 0, 0, 0.6); /* voile sombre pour lisibilité */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centré vertical */
+    align-items: center;     /* centré horizontal */
+    text-align: center;
+    padding: 20px;
+}
+
+/* Header et texte */
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    line-height: 1.6; /* espace entre les lignes */
+    margin-bottom: 30px;
+}
+
+/* ================================
+   Styles des boutons (vertical)
+================================ */
+.matieres, .quiz {
+    display: flex;
+    flex-direction: column; /* boutons empilés verticalement */
+    align-items: center;
+}
+
+.btn {
+    margin: 10px 0;
+    padding: 12px 25px;
+    background-color: #0077cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #005fa3;
+}
+
+/* ================================
+   Styles du quiz
+================================ */
+.quiz {
+    max-width: 600px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.quiz p {
+    margin-bottom: 10px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+/* ================================
+   Styles du résultat
+================================ */
+#solution p {
+    margin: 5px 0;
+    font-weight: bold;
+    color: yellow; /* couleur visible sur l'overlay */
+}
